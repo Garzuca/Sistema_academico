@@ -15,4 +15,5 @@ class Materia(models.Model):
 
     def __str__(self):
         return self.nombre_materia
-        
+# aqui una pequela prueba de terminal para un PR
+     
